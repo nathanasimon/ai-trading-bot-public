@@ -2,6 +2,11 @@
 
 An advanced autonomous AI trading system powered by the latest frontier models (Claude Sonnet 4.5, GPT-5 Pro, Grok 4 Fast, Gemini 2.5 Flash, DeepSeek V3, Qwen3 Max).
 
+## 🔒 Repository Versions
+
+- **Private Repository**: [ai-trading-bot](https://github.com/nathanasimon/ai-trading-bot) - For personal use
+- **Public Repository**: [ai-trading-bot-public](https://github.com/nathanasimon/ai-trading-bot-public) - Open source version
+
 ## 🚀 Quick Start
 
 ```bash
