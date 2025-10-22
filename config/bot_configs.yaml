@@ -1,0 +1,49 @@
+# Bot Configuration Examples
+
+## Claude Sonnet Bot
+bot_name: "Claude_Sonnet_Bot"
+ai_model: "claude-3-sonnet-20240229"
+strategy: "earnings_momentum"
+max_trades_per_day: 3
+min_confidence_threshold: 0.7
+lookback_days: 30
+earnings_window_days: 7
+
+## GPT-4 Bot
+bot_name: "GPT4_Bot"
+ai_model: "gpt-4"
+strategy: "earnings_volatility"
+max_trades_per_day: 3
+min_confidence_threshold: 0.75
+lookback_days: 30
+earnings_window_days: 7
+
+## Claude Opus Bot
+bot_name: "Claude_Opus_Bot"
+ai_model: "claude-3-opus-20240229"
+strategy: "earnings_surprise"
+max_trades_per_day: 2
+min_confidence_threshold: 0.8
+lookback_days: 45
+earnings_window_days: 5
+
+## Conservative Bot
+bot_name: "Conservative_Bot"
+ai_model: "claude-3-sonnet-20240229"
+strategy: "conservative_earnings"
+max_trades_per_day: 1
+min_confidence_threshold: 0.9
+lookback_days: 60
+earnings_window_days: 3
+
+## Aggressive Bot
+bot_name: "Aggressive_Bot"
+ai_model: "gpt-4"
+strategy: "aggressive_earnings"
+max_trades_per_day: 5
+min_confidence_threshold: 0.6
+lookback_days: 14
+earnings_window_days: 10
+
+
+

@@ -1,0 +1,39 @@
+Your Craft on AI: AI-Powered Options Trading Bot
+
+Concept
+I am building autonomous trading bots that use different AI models to analyze earnings data and make options trading decisions on TSMC, ASML, and JNJ stocks. Each bot operates with $1000 capital, trading 30 minutes before market close and after market open, allowing me to compare AI model performance while exploring ethical questions about AI-powered trading.
+
+How does it relate to my creative process?
+This project represents my exploration of AI as both a creative tool and competitive advantage in financial markets. I'm using AI to automate complex analytical processes that traditionally require extensive human expertise, while addressing fundamental questions about fairness and ethics in AI-powered trading.
+
+Critical Questions
+1. Is it ethical to use AI superintelligence against human traders without AI access?
+2. Does AI-powered trading create unfair advantages that undermine market fairness?
+3. How do we balance AI innovation with concerns about resource disparity?
+4. What are the implications of AI systems making autonomous financial decisions?
+5. Should there be regulatory frameworks for AI in financial markets?
+6. How do we ensure transparency in AI-driven trading systems?
+
+Technical Challenges
+1. Data Integration: Combining multiple data sources into coherent analysis
+2. API Reliability: Managing rate limits and outages in trading APIs
+3. Real-time Processing: Efficient data processing for rapid market changes
+4. Risk Management: Implementing position sizing and portfolio management
+5. AI Model Integration: Consistent input/output formats across different AI models
+6. Backtesting: Creating reliable historical testing frameworks
+
+AI Tools Explored
+
+Claude 3 Sonnet: Primary AI decision engine that analyzes market data and generates trading signals. Excels at understanding complex financial relationships and provides detailed reasoning for decisions.
+
+GPT-4: Alternative AI model for comparative analysis. Effective for rapid market analysis and structured response generation, though requires careful prompt engineering.
+
+yfinance: Python library for collecting real-time stock prices, earnings calendars, and options chains. Essential for building the data pipeline supporting AI decision-making.
+
+Alpaca Trading API: Enables paper trading execution, bridging AI analysis with market execution for testing AI-generated signals.
+
+Selected Tools for Final Project
+I will use Claude 3 Sonnet as the primary AI decision engine combined with yfinance for data collection and Alpaca for execution, creating a comprehensive AI-powered trading system that addresses ethical questions while demonstrating AI's potential and limitations in financial markets.
+
+
+

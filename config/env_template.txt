@@ -1,0 +1,24 @@
+# Environment Configuration
+# Copy this file to .env and fill in your API keys
+
+# Trading APIs
+ALPACA_API_KEY=your_alpaca_api_key_here
+ALPACA_SECRET_KEY=your_alpaca_secret_key_here
+ALPACA_BASE_URL=https://paper-api.alpaca.markets  # Use paper trading for testing
+
+# AI APIs - OpenRouter for all models
+OPENROUTER_API_KEY=your_openrouter_api_key_here
+
+# Trading Configuration - Let AI decide everything
+INITIAL_CAPITAL=1000
+
+# Trading Schedule
+PRE_CLOSE_MINUTES=30
+POST_OPEN_MINUTES=30
+
+# Logging
+LOG_LEVEL=INFO
+LOG_FILE=logs/trading_bot.log
+
+
+
