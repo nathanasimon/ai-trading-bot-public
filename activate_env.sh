@@ -22,3 +22,4 @@ echo "🎯 Ready to trade! Run: python main.py"
 echo "📝 To deactivate: deactivate"
 echo ""
 
+

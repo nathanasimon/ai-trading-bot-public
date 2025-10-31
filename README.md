@@ -1,38 +1,54 @@
-# AI-Powered Autonomous Trading Bot
-
-An advanced autonomous AI trading system powered by the latest frontier models (Claude Sonnet 4.5, GPT-5 Pro, Grok 4 Fast, Gemini 2.5 Flash, DeepSeek V3, Qwen3 Max).
-
-## 🔒 Repository Versions
-
-- **Private Repository**: [ai-trading-bot](https://github.com/nathanasimon/ai-trading-bot) - For personal use
-- **Public Repository**: [ai-trading-bot-public](https://github.com/nathanasimon/ai-trading-bot-public) - Open source version
-
-## 🚀 Quick Start
-
+y
+### Main Trading
 ```bash
-# 1. Setup environment
-python -m venv venv
-source venv/bin/activate  # On Windows: venv\Scripts\activate
-pip install -r requirements.txt
+# Main application (manual or scheduler mode)
+python main.py --mode manual --session market_analysis
+python main.py --mode manual --session trading_session
+python main.py --mode scheduler
 
-# 2. Configure API keys
-cp config/env_template.txt .env
-# Edit .env with your API keys
-
-# 3. Test setup
-python test_api_keys.py
-
-# 4. Start trading tomorrow
-./start_trading_tomorrow.sh
+# Execute trades
+python execute_trades_now.py          # Execute trades immediately
+python execute_stock_trades.py        # Execute stock trades
+python execute_real_options.py        # Execute options trades
+python execute_scheduled_trades.py    # Execute pre-scheduled trades
 ```
 
-## 🎯 Features
+### Options Trading
+```bash
+# Analyze options chains
+python analyze_options_chain.py
 
-- **Complete AI Autonomy**: AI chooses stocks, strategies, position sizes, risk
-- **7 Frontier Models**: Latest AI models for diverse trading strategies
-- **Real Trading**: Connected to Alpaca paper trading
-- **Live Tracking**: Real-time performance monitoring and data logging
-- **No Constraints**: AI has complete freedom to make all decisions
+# Schedule options for tomorrow
+python options_scheduler.py
+./schedule_tomorrow_options.sh
+```
+
+### Performance Tracking
+```bash
+# Live monitoring
+python live_monitor.py --mode monitor
+python live_monitor.py --mode report
+python live_monitor.py --mode signals --hours 24
+
+# Performance tracking
+python short_term_tracker.py
+python simple_tracker.py
+
+# Performance testing
+python ai_options_performance_test.py
+```
+
+### Setup & Testing
+```bash
+# Setup
+python setup_apis.py
+python setup_for_tomorrow.py
+./setup.sh
+
+# Testing
+python test_api_keys.py
+python test_setup.py
+```
 
 ## 📊 Live Monitoring
 
@@ -47,29 +63,96 @@ python live_monitor.py --mode report
 python live_monitor.py --mode signals --hours 24
 ```
 
-## ⚠️ Important
-
-- **Paper Trading Only**: Safe testing environment
-- **API Keys Required**: Alpaca + OpenRouter
-- **AI Autonomy**: Don't add human constraints
-- **Live Tracking**: All data saved to SQLite database
-
 ## 📁 Project Structure
 
 ```
 TradingBot/
-├── bots/                    # Trading bot implementations
-├── config/                  # Configuration files
-├── utils/                   # Utility modules
-├── data/                    # Performance database
-├── logs/                    # Trading logs
-├── main.py                  # Main application
-├── live_monitor.py          # Live monitoring
-├── dashboard.py             # Simple dashboard
-├── test_api_keys.py         # API testing
-└── start_trading_tomorrow.sh # Tomorrow setup
+├── bots/                           # Trading bot implementations
+│   ├── base_bot.py                # Base bot class
+│   └── earnings_bot.py            # Earnings-focused bot
+├── config/                         # Configuration files
+│   ├── bot_configs.yaml           # Bot configurations
+│   ├── config_loader.py           # Config loader
+│   ├── settings.py                # Settings management
+│   └── env_template.txt           # Environment template
+├── utils/                          # Utility modules
+│   ├── ai_decision_engine.py      # AI decision logic
+│   ├── data_collector.py          # Market data collection
+│   ├── scheduler.py               # Trading scheduler
+│   ├── monitoring.py              # Monitoring utilities
+│   └── live_monitor.py            # Headless live monitoring
+├── data/                           # Data storage
+│   ├── performance.db             # SQLite performance database
+│   ├── scheduled_trades.json      # Pre-scheduled trades
+│   └── *.json                     # Performance exports
+├── logs/                           # Trading logs
+│   ├── trading_bot.log            # Main log
+│   ├── real_options_execution.log # Options execution log
+│   ├── ai_options_performance.log # AI performance log
+│   └── options_chain_analysis.log # Options analysis log
+├── main.py                         # Main application entry point
+├── execute_real_options.py         # Options trade executor
+├── execute_scheduled_trades.py     # Scheduled trade executor
+├── execute_stock_trades.py         # Stock trade executor
+├── execute_trades_now.py           # Immediate trade executor
+├── analyze_options_chain.py        # Options chain analyzer
+├── options_scheduler.py            # Options scheduling system
+├── live_monitor.py                 # Live monitoring dashboard
+├── short_term_tracker.py           # Short-term trade tracking
+├── simple_tracker.py               # Simple trade tracking
+├── dashboard.py                    # Simple dashboard
+├── test_api_keys.py                # API testing
+├── setup_for_tomorrow.py           # Tomorrow setup
+└── start_trading_tomorrow.sh       # Quick start script
 ```
+
+## ⚠️ Important
+
+- **Paper Trading Only**: Safe testing environment via Alpaca paper trading
+- **API Keys Required**: Alpaca (trading) + OpenRouter (AI models)
+- **AI Autonomy**: Don't add human constraints - AI makes all decisions
+- **Live Tracking**: All data saved to SQLite database and JSON exports
+- **Risk Warning**: Even in paper trading, monitor AI decisions closely
+
+## 🎯 Trading Strategies Supported
+
+The AI can autonomously choose from:
+- **Momentum Trading**: Following price trends
+- **Scalping**: High-frequency, low-cost entries
+- **Volatility Straddles**: ATM call/put combinations
+- **Value Investing**: Finding undervalued stocks
+- **Growth Investing**: Investing in growing companies
+- **Technical Analysis**: Using charts and indicators
+- **Fundamental Analysis**: Analyzing company fundamentals
+- **Options Strategies**: Calls, puts, spreads, straddles
+
+## 📈 Performance Metrics Tracked
+
+- Portfolio value and returns
+- Total trades executed
+- Success rate
+- Profit/loss per trade
+- Trading frequency
+- Strategy performance
+- Model performance comparison
+
+## 🔐 Security & Best Practices
+
+- **API Keys**: Stored in `.env` file (never committed)
+- **Paper Trading**: Always test with paper trading first
+- **Logging**: Comprehensive logging for debugging and auditing
+- **Error Handling**: Robust error handling throughout
+
+## 📚 Documentation
+
+See `PROJECT_DOCUMENTATION.md` for complete technical documentation including:
+- System architecture
+- API integration details
+- Troubleshooting guides
+- Engineering challenges and solutions
 
 ## 🎉 Ready for Autonomous AI Trading!
 
-**Your AI trading bot has complete autonomy to make all trading decisions using the latest frontier models!** 🤖📈
+**Your AI trading bot has complete autonomy to make all trading decisions using the latest frontier models!** The system supports both stock and options trading with comprehensive performance tracking and monitoring. 🤖📈
+
+**Status**: ✅ Fully Operational | **Last Updated**: October 22, 2025
